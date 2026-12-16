@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyber Resilience Act : le guide pratique pour les fabricants d'objets connectés | FirmGarde</title>
+<meta name="description" content="Calendrier, notification sous 24 heures, classes de produits, exigences de l'annexe I, SBOM, durée de support, sanctions : ce que le CRA impose aux fabricants d'objets connectés, et par où commencer.">
+<link rel="canonical" href="https://firmgarde.com/guide-cyber-resilience-act/">
+<link rel="alternate" hreflang="fr" href="https://firmgarde.com/guide-cyber-resilience-act/">
+<link rel="alternate" hreflang="en" href="https://firmgarde.com/en/cyber-resilience-act-guide/">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/icon-512.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FirmGarde">
+<meta property="og:title" content="Cyber Resilience Act : le guide pratique pour les fabricants d'objets connectés | FirmGarde">
+<meta property="og:description" content="Calendrier, notification sous 24 heures, classes de produits, exigences de l'annexe I, SBOM, durée de support, sanctions : ce que le CRA impose aux fabricants d'objets connectés, et par où commencer.">
+<meta property="og:url" content="https://firmgarde.com/guide-cyber-resilience-act/">
+<meta property="og:image" content="https://firmgarde.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d6e6a">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 339 80" role="img" aria-label="FirmGarde"><g transform="scale(2.5)"><path d="M16 2 4 7v8c0 7.3 5.1 13.4 12 15 6.9-1.6 12-7.7 12-15V7z" fill="#0D6E6A"/><g stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" fill="none"><rect x="11.5" y="10" width="9" height="10" rx="1.4"/><line x1="9.6" y1="12.6" x2="11.5" y2="12.6"/><line x1="20.5" y1="12.6" x2="22.4" y2="12.6"/><line x1="9.6" y1="15" x2="11.5" y2="15"/><line x1="20.5" y1="15" x2="22.4" y2="15"/><line x1="9.6" y1="17.4" x2="11.5" y2="17.4"/><line x1="20.5" y1="17.4" x2="22.4" y2="17.4"/><line x1="13.8" y1="8.1" x2="13.8" y2="10"/><line x1="13.8" y1="20" x2="13.8" y2="21.9"/><line x1="16" y1="8.1" x2="16" y2="10"/><line x1="16" y1="20" x2="16" y2="21.9"/><line x1="18.2" y1="8.1" x2="18.2" y2="10"/><line x1="18.2" y1="20" x2="18.2" y2="21.9"/></g><rect x="14.3" y="13.3" width="3.4" height="3.4" rx="0.6" fill="#FFFFFF"/></g><path d="M101.1640625 57.28H108.3125V43.87375H122.5859375V38.0378125H108.3125V28.2878125H124.1328125V22.358125H101.1640625ZM128.211875 57.28H135.243125V31.076875H128.211875ZM131.7275 27.655C133.836875 27.655 135.5946875 26.06125 135.5946875 24.045625C135.5946875 22.0534375 133.836875 20.43625 131.7275 20.43625C129.5946875 20.43625 127.86031249999999 22.0534375 127.86031249999999 24.045625C127.86031249999999 26.06125 129.5946875 27.655 131.7275 27.655ZM140.25968749999998 57.28H147.29093749999998V42.37375C147.29093749999998 39.1159375 149.65812499999998 36.889375 152.89249999999998 36.889375C153.92374999999998 36.889375 155.30656249999998 37.0534375 155.93937499999998 37.2409375V30.9596875C155.30656249999998 30.8190625 154.39249999999998 30.7253125 153.66593749999998 30.7253125C150.71281249999998 30.7253125 148.29874999999998 32.4128125 147.33781249999998 35.6471875H147.05656249999998V31.076875H140.25968749999998ZM158.84656249999998 57.28H165.87781249999998V41.43625C165.87781249999998 38.295625 167.77624999999998 36.56125 170.26062499999998 36.56125C172.65124999999998 36.56125 174.33874999999998 38.201875 174.33874999999998 40.7565625V57.28H181.13562499999998V41.155C181.13562499999998 38.4128125 182.77624999999998 36.56125 185.44812499999998 36.56125C187.81531249999998 36.56125 189.59656249999998 37.9909375 189.59656249999998 40.9440625V57.28H196.65124999999998V39.608125C196.65124999999998 33.9128125 193.08874999999998 30.6784375 188.28406249999998 30.6784375C184.67468749999998 30.6784375 181.34656249999998 32.53 179.86999999999998 36.56125C178.65124999999998 32.576875 176.47156249999998 30.6784375 173.11999999999998 30.6784375C169.97937499999998 30.6784375 167.04968749999998 32.3425 165.64343749999998 36.1628125L165.36218749999998 31.076875H158.84656249999998Z" fill="#15212A"/><path d="M217.32406249999997 57.74875C226.08968749999997 57.74875 232.39437499999997 52.1940625 232.39437499999997 43.03V38.670625H217.86312499999997V44.108125H225.45687499999997C225.33968749999997 48.5846875 222.33968749999997 51.3971875 217.37093749999997 51.3971875C211.76937499999997 51.3971875 208.15999999999997 47.201875 208.15999999999997 39.795625C208.15999999999997 32.389375 211.88656249999997 28.2409375 217.27718749999997 28.2409375C221.16781249999997 28.2409375 223.79281249999997 30.28 224.77718749999997 33.608125H232.04281249999997C231.05843749999997 26.7175 225.01156249999997 21.889375 217.15999999999997 21.889375C207.97249999999997 21.889375 200.89437499999997 28.545625 200.89437499999997 39.8659375C200.89437499999997 50.905 207.52718749999997 57.74875 217.32406249999997 57.74875ZM244.06718749999996 57.795625C247.93437499999996 57.795625 250.46562499999996 56.0846875 251.73124999999996 53.6471875H251.96562499999996V57.28H258.62187499999993V39.6315625C258.62187499999993 33.28 253.13749999999996 30.74875 247.51249999999996 30.74875C241.65312499999996 30.74875 237.43437499999996 33.3503125 236.09843749999996 37.8971875L242.54374999999996 38.9753125C243.10624999999996 37.2878125 244.77031249999996 35.951875 247.48906249999996 35.951875C250.11406249999996 35.951875 251.59062499999996 37.2175 251.59062499999996 39.4440625V39.56125C251.59062499999996 41.2721875 249.73906249999996 41.4596875 245.23906249999996 41.905C240.08281249999996 42.3971875 235.34843749999996 44.0846875 235.34843749999996 49.9440625C235.34843749999996 55.12375 239.07499999999996 57.795625 244.06718749999996 57.795625ZM246.05937499999996 52.8503125C243.73906249999996 52.8503125 242.09843749999996 51.795625 242.09843749999996 49.7565625C242.09843749999996 47.6471875 243.83281249999996 46.639375 246.43437499999996 46.264375C247.98124999999996 46.0534375 250.77031249999996 45.6784375 251.63749999999996 45.0690625V47.905C251.63749999999996 50.670625 249.34062499999996 52.8503125 246.05937499999996 52.8503125ZM263.66187499999995 57.28H270.69312499999995V42.37375C270.69312499999995 39.1159375 273.06031249999995 36.889375 276.29468749999995 36.889375C277.32593749999995 36.889375 278.70874999999995 37.0534375 279.34156249999995 37.2409375V30.9596875C278.70874999999995 30.8190625 277.79468749999995 30.7253125 277.06812499999995 30.7253125C274.11499999999995 30.7253125 271.70093749999995 32.4128125 270.73999999999995 35.6471875H270.45874999999995V31.076875H263.66187499999995ZM291.8346875 57.7253125C296.1003125 57.7253125 298.28 55.1940625 299.2409375 53.0846875H299.5925V57.28H306.5065625V22.358125H299.4753125V35.483125H299.2409375C298.3034375 33.3971875 296.2409375 30.74875 291.7878125 30.74875C285.9753125 30.74875 281.1471875 35.2721875 281.1471875 44.2253125C281.1471875 52.9440625 285.7878125 57.7253125 291.8346875 57.7253125ZM293.9909375 52.076875C290.3346875 52.076875 288.3659375 48.8190625 288.3659375 44.201875C288.3659375 39.608125 290.2878125 36.37375 293.9909375 36.37375C297.6003125 36.37375 299.6159375 39.4440625 299.6159375 44.201875C299.6159375 48.93625 297.576875 52.076875 293.9909375 52.076875ZM323.3825 57.795625C329.47625 57.795625 333.648125 54.9596875 334.9371875 50.6003125L328.5621875 49.405C327.8121875 51.420625 325.960625 52.49875 323.4996875 52.49875C319.960625 52.49875 317.57 50.295625 317.4059375 46.0065625H335.335625V44.0378125C335.335625 35.0846875 329.8746875 30.74875 323.0309375 30.74875C315.366875 30.74875 310.445 36.233125 310.445 44.3190625C310.445 52.5925 315.366875 57.795625 323.3825 57.795625ZM317.4528125 41.6003125C317.7340625 38.3659375 319.7496875 36.045625 323.10125 36.045625C326.3590625 36.045625 328.210625 38.1784375 328.5621875 41.6003125Z" fill="#0D6E6A"/></svg>
+</a>
+  <nav class="links"><a class="hide-sm" href="/">Accueil</a><a class="hide-sm" href="/#produit">Ce que produit FirmGarde</a><a class="lang" href="/en/cyber-resilience-act-guide/" hreflang="en" title="English version">EN</a><a class="btn primary small" href="mailto:contact@firmgarde.com?subject=Analyse%20gratuite%20d%27un%20firmware">Analyse gratuite</a></nav>
+</div></header>
+<main>
+<article class="article">
+<span class="eyebrow">Guide · Cyber Resilience Act</span>
+<h1>Cyber Resilience Act : le guide pratique pour les fabricants d'objets connectés</h1>
+<p class="meta">Mis à jour le 16 décembre 2026 · 10 minutes de lecture</p>
+
+<div class="tldr"><strong>L'essentiel en 5 points</strong>
+<ul>
+<li>Le CRA (règlement UE 2024/2847) s'applique à presque tout produit matériel ou logiciel connecté vendu dans l'UE.</li>
+<li><strong>Depuis le 11 septembre 2026</strong>, toute vulnérabilité activement exploitée dans vos produits doit être notifiée : alerte précoce sous 24 heures, notification sous 72 heures.</li>
+<li>Cette obligation vise aussi les produits <strong>déjà sur le marché</strong>.</li>
+<li><strong>Le 11 décembre 2027</strong>, tout le reste s'applique : exigences essentielles, SBOM, gestion des vulnérabilités, marquage CE.</li>
+<li>Amendes jusqu'à 15 millions d'euros ou 2,5 % du chiffre d'affaires mondial.</li>
+</ul></div>
+
+<nav class="toc" aria-label="Sommaire"><strong>Sommaire</strong>
+<ol>
+<li><a href="#concerne">Votre produit est-il concerné ?</a></li>
+<li><a href="#calendrier">Le calendrier</a></li>
+<li><a href="#notification">La notification sous 24 heures (article 14)</a></li>
+<li><a href="#classes">Produit par défaut, important ou critique ?</a></li>
+<li><a href="#exigences">Les exigences essentielles (annexe I)</a></li>
+<li><a href="#support">Durée de support et mises à jour</a></li>
+<li><a href="#sanctions">Les sanctions</a></li>
+<li><a href="#commencer">Par où commencer : 6 étapes</a></li>
+</ol></nav>
+
+<h2 id="concerne">1. Votre produit est-il concerné ?</h2>
+<p>Le CRA vise les « produits comportant des éléments numériques » : tout matériel ou logiciel qui peut se connecter, directement ou indirectement, à un appareil ou à un réseau. Pour un fabricant d'objets connectés, cela couvre en pratique :</p>
+<ul>
+<li>l'appareil lui-même et son firmware ;</li>
+<li>les passerelles, modules radio et cartes électroniques vendus séparément ;</li>
+<li>les applications mobiles et les logiciels livrés avec le produit ;</li>
+<li>le traitement de données à distance indispensable au fonctionnement du produit (le cloud de paramétrage, par exemple).</li>
+</ul>
+<p><strong>Qui est le fabricant ?</strong> C'est l'entreprise qui met le produit sur le marché sous son nom ou sa marque, même si la conception ou la fabrication est sous-traitée. Un donneur d'ordre qui vend sous sa marque un produit fabriqué par un ODM porte les obligations du fabricant.</p>
+<p><strong>Les exclusions</strong> sont limitées : dispositifs médicaux, véhicules, aéronautique et équipements marins relèvent de leurs propres règlements. Les produits développés exclusivement pour la défense ou la sécurité nationale sont aussi exclus.</p>
+
+<h2 id="calendrier">2. Le calendrier</h2>
+<table class="tbl">
+<tr><th>Date</th><th>Ce qui s'applique</th></tr>
+<tr><td>10 décembre 2024</td><td>Entrée en vigueur du règlement.</td></tr>
+<tr><td>11 juin 2026</td><td>Règles relatives aux organismes notifiés, qui évalueront certains produits.</td></tr>
+<tr><td>11 septembre 2026</td><td><strong>Obligation de notification</strong> (article 14) des vulnérabilités activement exploitées et des incidents graves.</td></tr>
+<tr><td>11 décembre 2027</td><td><strong>Application complète</strong> : exigences essentielles, documentation technique, évaluation de la conformité, marquage CE.</td></tr>
+</table>
+
+<h2 id="notification">3. La notification sous 24 heures (article 14)</h2>
+<p>Depuis le 11 septembre 2026, un fabricant doit signaler deux types d'événements : les <strong>vulnérabilités activement exploitées</strong> dans ses produits, et les <strong>incidents graves</strong> qui affectent leur sécurité. Les notifications se font une seule fois, sur la plateforme unique de signalement gérée par l'ENISA, l'agence européenne de cybersécurité.</p>
+<table class="tbl">
+<tr><th>Délai</th><th>Ce qu'il faut envoyer</th></tr>
+<tr><td>24 heures</td><td>Alerte précoce, à compter du moment où vous avez connaissance de la vulnérabilité ou de l'incident.</td></tr>
+<tr><td>72 heures</td><td>Notification : informations générales et première évaluation.</td></tr>
+<tr><td>14 jours</td><td>Rapport final pour une vulnérabilité, au plus tard 14 jours après la mise à disposition d'un correctif ou d'une mesure d'atténuation.</td></tr>
+<tr><td>1 mois</td><td>Rapport final pour un incident grave.</td></tr>
+</table>
+<p><strong>Le vrai défi n'est pas le formulaire, c'est de savoir.</strong> Pour notifier en 24 heures, il faut pouvoir répondre rapidement à une question simple : « cette faille, publiée ce matin, touche-t-elle l'un de nos firmwares en service ? ». Sans inventaire à jour des composants de chaque version livrée, c'est impossible.</p>
+<p>Les micro et petites entreprises ne peuvent pas être sanctionnées pour le seul non-respect du délai de 24 heures de l'alerte précoce. L'obligation de notifier, elle, reste entière.</p>
+
+<h2 id="classes">4. Produit par défaut, important ou critique ?</h2>
+<p>La catégorie de votre produit détermine qui évalue sa conformité.</p>
+<table class="tbl">
+<tr><th>Catégorie</th><th>Exemples</th><th>Évaluation</th></tr>
+<tr><td>Par défaut</td><td>La grande majorité des produits : capteurs, objets connectés sans fonction de sécurité, TV connectées…</td><td>Autoévaluation par le fabricant (module A).</td></tr>
+<tr><td>Important, classe I</td><td>Routeurs et modems, produits domotiques de sécurité (serrures connectées, caméras de sécurité, alarmes, babyphones), lecteurs de contrôle d'accès, assistants domotiques, jouets connectés interactifs…</td><td>Autoévaluation possible <strong>seulement</strong> en appliquant une norme harmonisée ; sinon, organisme notifié.</td></tr>
+<tr><td>Important, classe II</td><td>Pare-feu, systèmes de détection d'intrusion, hyperviseurs, microprocesseurs et microcontrôleurs inviolables…</td><td>Organisme notifié obligatoire.</td></tr>
+<tr><td>Critique</td><td>Passerelles de compteurs intelligents, cartes à puce, modules matériels de sécurité…</td><td>Exigences les plus strictes, pouvant aller jusqu'à une certification européenne.</td></tr>
+</table>
+<p>Les listes complètes figurent aux annexes III et IV du règlement, et la Commission a publié des définitions détaillées de chaque catégorie. C'est la <strong>fonction principale</strong> du produit qui compte, pas la présence d'un composant.</p>
+
+<h2 id="exigences">5. Les exigences essentielles (annexe I)</h2>
+<h3>Partie I : la sécurité du produit</h3>
+<ul>
+<li>Être livré sans vulnérabilité exploitable connue.</li>
+<li>Être sécurisé par défaut, avec la possibilité de revenir à l'état d'origine.</li>
+<li>Pouvoir recevoir des mises à jour de sécurité, automatiques par défaut quand c'est pertinent.</li>
+<li>Protéger contre les accès non autorisés, par des mécanismes d'authentification et de gestion des accès adaptés.</li>
+<li>Protéger la confidentialité et l'intégrité des données, du firmware et de la configuration.</li>
+<li>Limiter la surface d'attaque et l'impact d'un incident, journaliser les événements de sécurité.</li>
+</ul>
+<h3>Partie II : la gestion des vulnérabilités</h3>
+<ul>
+<li><strong>Identifier et documenter les composants</strong> du produit, notamment avec une nomenclature logicielle (SBOM) lisible par machine, couvrant au moins les dépendances de premier niveau.</li>
+<li>Corriger les vulnérabilités sans délai, par des mises à jour de sécurité gratuites.</li>
+<li>Tester régulièrement la sécurité du produit.</li>
+<li>Publier les vulnérabilités corrigées et mettre en place une politique de divulgation coordonnée, avec une adresse de contact.</li>
+</ul>
+<p>Le SBOM n'a pas besoin d'être public : il fait partie de la documentation technique, à fournir aux autorités de surveillance du marché sur demande.</p>
+
+<h2 id="support">6. Durée de support et mises à jour</h2>
+<p>Le fabricant fixe une <strong>durée de support</strong> qui correspond à la durée d'utilisation attendue du produit, en règle générale <strong>au moins cinq ans</strong>. Une durée plus courte n'est possible que si le produit est réellement utilisé moins longtemps. Pendant toute cette période, il doit traiter les vulnérabilités et fournir les correctifs.</p>
+<p>La date de fin de support doit être indiquée clairement à l'acheteur. La documentation technique et la déclaration de conformité doivent rester disponibles au moins dix ans.</p>
+
+<h2 id="sanctions">7. Les sanctions</h2>
+<p>Le non-respect des exigences essentielles ou des obligations des articles 13 et 14 (dont la notification) peut entraîner une amende allant jusqu'à <strong>15 millions d'euros ou 2,5 % du chiffre d'affaires mondial annuel</strong>, le montant le plus élevé étant retenu. Les autorités peuvent aussi exiger une mise en conformité, restreindre la vente du produit, ou le faire retirer ou rappeler.</p>
+
+<h2 id="commencer">8. Par où commencer : 6 étapes</h2>
+<ol class="checklist">
+<li><strong>Listez vos produits et leurs versions en service.</strong> Pas seulement le catalogue actuel : toutes les versions de firmware encore utilisées par vos clients sont concernées par la notification.</li>
+<li><strong>Classez chaque produit</strong> : par défaut, important (classe I ou II) ou critique. La classe décide du parcours d'évaluation et du budget.</li>
+<li><strong>Établissez le SBOM de chaque firmware livré.</strong> Le code source de vos sous-traitants ou de vos SDK n'est pas toujours disponible : l'analyse du binaire livré donne l'inventaire réel.</li>
+<li><strong>Mettez en place une veille</strong> sur les vulnérabilités de ces composants, en priorité celles du catalogue des vulnérabilités exploitées (KEV) de la CISA.</li>
+<li><strong>Préparez la notification</strong> : qui décide, qui notifie, avec quelles informations. Inscrivez-vous sur la plateforme de l'ENISA avant d'en avoir besoin.</li>
+<li><strong>Fixez vos durées de support et votre politique de divulgation</strong>, avec une adresse de contact pour les chercheurs en sécurité.</li>
+</ol>
+
+<div class="offer">
+<div><span class="eyebrow" style="color:#7fd3cc">FirmGarde</span><h2 style="margin-top:0;padding-top:0">Les étapes 3 et 4, en quelques minutes</h2><p>FirmGarde analyse le firmware tel que vous le livrez, sans le code source. Il produit le SBOM, classe les vulnérabilités connues selon leur exploitation réelle, passe en revue les exigences de l'annexe I, et prépare le brouillon de notification de l'article 14. La décision et la notification restent les vôtres.</p></div>
+<div class="cta"><a class="btn primary" href="mailto:contact@firmgarde.com?subject=Analyse%20gratuite%20d%27un%20firmware">Analyser un firmware gratuitement</a><span class="mail">ou écrivez à <a href="mailto:contact@firmgarde.com">contact@firmgarde.com</a></span></div>
+</div>
+
+<h2>Sources officielles</h2>
+<ul class="sources">
+<li><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj" rel="noopener">Règlement (UE) 2024/2847 (texte officiel, EUR-Lex)</a></li>
+<li><a href="https://digital-strategy.ec.europa.eu/en/policies/cra-reporting" rel="noopener">Commission européenne : obligations de notification du CRA</a></li>
+<li><a href="https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act" rel="noopener">Commission européenne : présentation du Cyber Resilience Act</a></li>
+<li><a href="https://www.enisa.europa.eu/" rel="noopener">ENISA, agence de l'Union européenne pour la cybersécurité</a></li>
+</ul>
+
+<p class="disclaimer">Ce guide est fourni à titre d'information générale et ne constitue pas un avis juridique. Pour classer un produit ou valider une procédure de conformité, appuyez-vous sur le texte officiel et, si besoin, sur un conseil spécialisé.</p>
+</article>
+
+</main>
+<footer><div class="wrap">
+  <a class="brand" href="/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 339 80" role="img" aria-label="FirmGarde"><g transform="scale(2.5)"><path d="M16 2 4 7v8c0 7.3 5.1 13.4 12 15 6.9-1.6 12-7.7 12-15V7z" fill="#0D6E6A"/><g stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" fill="none"><rect x="11.5" y="10" width="9" height="10" rx="1.4"/><line x1="9.6" y1="12.6" x2="11.5" y2="12.6"/><line x1="20.5" y1="12.6" x2="22.4" y2="12.6"/><line x1="9.6" y1="15" x2="11.5" y2="15"/><line x1="20.5" y1="15" x2="22.4" y2="15"/><line x1="9.6" y1="17.4" x2="11.5" y2="17.4"/><line x1="20.5" y1="17.4" x2="22.4" y2="17.4"/><line x1="13.8" y1="8.1" x2="13.8" y2="10"/><line x1="13.8" y1="20" x2="13.8" y2="21.9"/><line x1="16" y1="8.1" x2="16" y2="10"/><line x1="16" y1="20" x2="16" y2="21.9"/><line x1="18.2" y1="8.1" x2="18.2" y2="10"/><line x1="18.2" y1="20" x2="18.2" y2="21.9"/></g><rect x="14.3" y="13.3" width="3.4" height="3.4" rx="0.6" fill="#FFFFFF"/></g><path d="M101.1640625 57.28H108.3125V43.87375H122.5859375V38.0378125H108.3125V28.2878125H124.1328125V22.358125H101.1640625ZM128.211875 57.28H135.243125V31.076875H128.211875ZM131.7275 27.655C133.836875 27.655 135.5946875 26.06125 135.5946875 24.045625C135.5946875 22.0534375 133.836875 20.43625 131.7275 20.43625C129.5946875 20.43625 127.86031249999999 22.0534375 127.86031249999999 24.045625C127.86031249999999 26.06125 129.5946875 27.655 131.7275 27.655ZM140.25968749999998 57.28H147.29093749999998V42.37375C147.29093749999998 39.1159375 149.65812499999998 36.889375 152.89249999999998 36.889375C153.92374999999998 36.889375 155.30656249999998 37.0534375 155.93937499999998 37.2409375V30.9596875C155.30656249999998 30.8190625 154.39249999999998 30.7253125 153.66593749999998 30.7253125C150.71281249999998 30.7253125 148.29874999999998 32.4128125 147.33781249999998 35.6471875H147.05656249999998V31.076875H140.25968749999998ZM158.84656249999998 57.28H165.87781249999998V41.43625C165.87781249999998 38.295625 167.77624999999998 36.56125 170.26062499999998 36.56125C172.65124999999998 36.56125 174.33874999999998 38.201875 174.33874999999998 40.7565625V57.28H181.13562499999998V41.155C181.13562499999998 38.4128125 182.77624999999998 36.56125 185.44812499999998 36.56125C187.81531249999998 36.56125 189.59656249999998 37.9909375 189.59656249999998 40.9440625V57.28H196.65124999999998V39.608125C196.65124999999998 33.9128125 193.08874999999998 30.6784375 188.28406249999998 30.6784375C184.67468749999998 30.6784375 181.34656249999998 32.53 179.86999999999998 36.56125C178.65124999999998 32.576875 176.47156249999998 30.6784375 173.11999999999998 30.6784375C169.97937499999998 30.6784375 167.04968749999998 32.3425 165.64343749999998 36.1628125L165.36218749999998 31.076875H158.84656249999998Z" fill="#15212A"/><path d="M217.32406249999997 57.74875C226.08968749999997 57.74875 232.39437499999997 52.1940625 232.39437499999997 43.03V38.670625H217.86312499999997V44.108125H225.45687499999997C225.33968749999997 48.5846875 222.33968749999997 51.3971875 217.37093749999997 51.3971875C211.76937499999997 51.3971875 208.15999999999997 47.201875 208.15999999999997 39.795625C208.15999999999997 32.389375 211.88656249999997 28.2409375 217.27718749999997 28.2409375C221.16781249999997 28.2409375 223.79281249999997 30.28 224.77718749999997 33.608125H232.04281249999997C231.05843749999997 26.7175 225.01156249999997 21.889375 217.15999999999997 21.889375C207.97249999999997 21.889375 200.89437499999997 28.545625 200.89437499999997 39.8659375C200.89437499999997 50.905 207.52718749999997 57.74875 217.32406249999997 57.74875ZM244.06718749999996 57.795625C247.93437499999996 57.795625 250.46562499999996 56.0846875 251.73124999999996 53.6471875H251.96562499999996V57.28H258.62187499999993V39.6315625C258.62187499999993 33.28 253.13749999999996 30.74875 247.51249999999996 30.74875C241.65312499999996 30.74875 237.43437499999996 33.3503125 236.09843749999996 37.8971875L242.54374999999996 38.9753125C243.10624999999996 37.2878125 244.77031249999996 35.951875 247.48906249999996 35.951875C250.11406249999996 35.951875 251.59062499999996 37.2175 251.59062499999996 39.4440625V39.56125C251.59062499999996 41.2721875 249.73906249999996 41.4596875 245.23906249999996 41.905C240.08281249999996 42.3971875 235.34843749999996 44.0846875 235.34843749999996 49.9440625C235.34843749999996 55.12375 239.07499999999996 57.795625 244.06718749999996 57.795625ZM246.05937499999996 52.8503125C243.73906249999996 52.8503125 242.09843749999996 51.795625 242.09843749999996 49.7565625C242.09843749999996 47.6471875 243.83281249999996 46.639375 246.43437499999996 46.264375C247.98124999999996 46.0534375 250.77031249999996 45.6784375 251.63749999999996 45.0690625V47.905C251.63749999999996 50.670625 249.34062499999996 52.8503125 246.05937499999996 52.8503125ZM263.66187499999995 57.28H270.69312499999995V42.37375C270.69312499999995 39.1159375 273.06031249999995 36.889375 276.29468749999995 36.889375C277.32593749999995 36.889375 278.70874999999995 37.0534375 279.34156249999995 37.2409375V30.9596875C278.70874999999995 30.8190625 277.79468749999995 30.7253125 277.06812499999995 30.7253125C274.11499999999995 30.7253125 271.70093749999995 32.4128125 270.73999999999995 35.6471875H270.45874999999995V31.076875H263.66187499999995ZM291.8346875 57.7253125C296.1003125 57.7253125 298.28 55.1940625 299.2409375 53.0846875H299.5925V57.28H306.5065625V22.358125H299.4753125V35.483125H299.2409375C298.3034375 33.3971875 296.2409375 30.74875 291.7878125 30.74875C285.9753125 30.74875 281.1471875 35.2721875 281.1471875 44.2253125C281.1471875 52.9440625 285.7878125 57.7253125 291.8346875 57.7253125ZM293.9909375 52.076875C290.3346875 52.076875 288.3659375 48.8190625 288.3659375 44.201875C288.3659375 39.608125 290.2878125 36.37375 293.9909375 36.37375C297.6003125 36.37375 299.6159375 39.4440625 299.6159375 44.201875C299.6159375 48.93625 297.576875 52.076875 293.9909375 52.076875ZM323.3825 57.795625C329.47625 57.795625 333.648125 54.9596875 334.9371875 50.6003125L328.5621875 49.405C327.8121875 51.420625 325.960625 52.49875 323.4996875 52.49875C319.960625 52.49875 317.57 50.295625 317.4059375 46.0065625H335.335625V44.0378125C335.335625 35.0846875 329.8746875 30.74875 323.0309375 30.74875C315.366875 30.74875 310.445 36.233125 310.445 44.3190625C310.445 52.5925 315.366875 57.795625 323.3825 57.795625ZM317.4528125 41.6003125C317.7340625 38.3659375 319.7496875 36.045625 323.10125 36.045625C326.3590625 36.045625 328.210625 38.1784375 328.5621875 41.6003125Z" fill="#0D6E6A"/></svg>
+</a>
+  <span>© 2026 FirmGarde · <a href="mailto:contact@firmgarde.com">Contact</a> · <a href="https://www.linkedin.com/company/firmgarde" rel="noopener">LinkedIn</a> · <a href="/en/cyber-resilience-act-guide/">English version</a></span>
+</div></footer>
+</body>
+</html>
